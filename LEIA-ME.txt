@@ -1,0 +1,49 @@
+AGENDA CLÍNICA — como colocar no ar
+===================================
+
+1) HOSPEDAR NO NETLIFY (leva 1 minuto, de graça)
+
+   a. Descompacte este zip.
+   b. Abra  https://app.netlify.com/drop
+   c. Arraste a PASTA descompactada (não o zip) para o quadrado da página.
+   d. Pronto. O Netlify devolve um endereço tipo
+         https://algum-nome-aleatorio.netlify.app
+      Em "Site configuration > Change site name" dá para trocar para algo
+      como  agenda-clinica-fulana.netlify.app
+
+2) INSTALAR NO CELULAR (vira ícone, abre em tela cheia, sem barra do navegador)
+
+   Android / Chrome: abra o endereço, toque nos três pontinhos e escolha
+   "Adicionar à tela inicial" ou "Instalar aplicativo".
+
+   iPhone / Safari: abra o endereço, toque no botão de compartilhar e
+   escolha "Adicionar à Tela de Início".
+
+   Depois da primeira abertura o app funciona sem internet.
+
+3) BACKUP — IMPORTANTE
+
+   As consultas ficam salvas SÓ no aparelho, não em servidor. Ninguém mais
+   vê os dados dos pacientes, mas se o celular for formatado ou trocado, a
+   agenda se perde.
+
+   Dentro do app: engrenagem (canto superior direito) > Exportar dados.
+   Gera um arquivo .json que pode ser guardado no Google Drive ou mandado
+   para você mesma no WhatsApp. Para restaurar: Importar dados.
+
+4) SE QUISER MESMO UM .APK
+
+   Com o site no ar, use  https://www.pwabuilder.com  — cole o endereço do
+   Netlify e ele gera o pacote Android para instalar ou publicar na Play Store.
+
+ARQUIVOS
+   index.html ............ o app inteiro (visual, calendário, feriados)
+   manifest.webmanifest .. faz o Android/iOS tratar como aplicativo
+   sw.js ................. permite usar offline
+   icone-*.png ........... ícone na tela inicial
+
+AJUSTES DENTRO DO APP (engrenagem)
+   - horário da tarde e da noite
+   - clínicas em destaque: nome, dias da semana, período e cor
+     (ex.: "Endodontia II", quartas, de 17/09/2026 a 20/11/2026, azul)
+   - lista dos feriados do ano em Natal/RN
